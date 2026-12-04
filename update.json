@@ -1,0 +1,9 @@
+{
+  "packageName": "ru.pathstars.game",
+  "versionCode": 33,
+  "versionName": "0.1.7C",
+  "apk": "Path_to_Stars_0.1.7C_Test.apk",
+  "size": 7638812,
+  "sha256": "2ebdb805f7bff54a6f5d8609171be2021a2607af6a26e61c0982f9cf3e8b7558",
+  "notes": "Сохранения защищены ключом Android, шагомер фильтрует неправдоподобные скачки. Канал C проверяет обновления в отдельной ветке GitHub."
+}
