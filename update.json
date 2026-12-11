@@ -1,9 +1,9 @@
 {
   "packageName": "ru.pathstars.game",
-  "versionCode": 39,
-  "versionName": "0.1.13C",
-  "apk": "Path_to_Stars_0.1.13C_Test.apk",
-  "size": 8663597,
-  "sha256": "9b98f2e65df123cc53790d4391d564aeea4023c8c96e07919f84edbff235b5a8",
+  "versionCode": 40,
+  "versionName": "0.1.14C",
+  "apk": "Path_to_Stars_0.1.14C_Test.apk",
+  "size": 8679981,
+  "sha256": "0502806165fdc61402d2f18acf28684e6a65c7f4f5a157e29e6d2d3104f619ff",
   "notes": "Обновление канала C."
 }
